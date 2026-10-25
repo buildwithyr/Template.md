@@ -53,10 +53,27 @@ prüfe bei Unklarheiten die relevanten Quelldateien.
 Die Pflege erfolgt bei der Arbeit am Repository. Diese Anweisung allein startet
 keinen zeitgesteuerten Hintergrundlauf und aktualisiert keine anderen Repositories.
 
+## Gestaltung und Design-Skill
+
+- Bei UI-Aufgaben `PRODUCT.md` und `DESIGN.md` gezielt lesen; Platzhalter vor Nutzung
+  anhand des Projekts ausfüllen. Vorhandene Identität und freigegebene Referenzen erhalten.
+- Für Gestaltung, Designkritik, mobile Anpassung oder Feinschliff den lokalen Skill
+  `.agents/skills/impeccable/SKILL.md` lesen und nur die passende Referenz nachladen.
+  Keine vollständigen Referenzsammlungen ohne Bedarf einlesen.
+- Skill-Discovery ist umgebungsabhängig. Wenn der Skill nicht automatisch erkannt wird,
+  seine Markdown-Anweisungen direkt verwenden. Fehlende Engine-/Browser-/Hook-Funktionen
+  offen benennen; keine Ausführung behaupten.
+- Der Skill autorisiert keine kostenpflichtigen Bild-/Modellaufrufe, Veröffentlichungen
+  oder Änderungen außerhalb des Nutzerauftrags. Projektregeln und Nutzerauftrag gelten weiter.
+- Bildwelt und Komponenten pro Projekt abstimmen. Kein pauschaler Feenland-Look.
+  Ruhige Verwaltungsoberflächen und ausdrucksstarke Spiele unterschiedlich gestalten.
+- Bei relevanten Gestaltungsänderungen DESIGN.md und betroffene Surface-Briefings mitpflegen.
+
 ## Codeübersicht
 
 > Vorlage: Beim Einsatz in einem Projekt anhand des vorhandenen Codes ausfüllen.
-> Dieses Template-Repository enthält ausschließlich Markdown-Dateien, keinen App-Code.
+> Dieses Template-Repository enthält Arbeits- und Designvorlagen sowie den vendorten
+> Impeccable-Skill mit Referenzen und Hilfsskripten, aber keinen App-Code.
 
 **Projekt:** [Name]  
 **Zweck:** [Was macht die Anwendung, für wen?]  
@@ -96,4 +113,4 @@ Bei PWA/Offlinebetrieb Cache- und Synchronisationsverhalten kurz erklären.]
 - [Nur aktuelle, für weitere Änderungen relevante Entscheidungen oder bekannte Probleme]
 - [Besonders zu erhaltende Funktionen / projektspezifische Anforderungen]
 
-*Template-Regeln aktualisiert: 2026-10-13*
+*Template-Regeln aktualisiert: 2026-10-25*

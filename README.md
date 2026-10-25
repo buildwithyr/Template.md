@@ -1,30 +1,36 @@
 # Projekt-Template für Codex/ChatGPT und Claude Code
 
-Kompakte Arbeitsanweisungen und eine laufend gepflegte Codeübersicht für Yannicks Projekte.
+Arbeitsregeln, Codeübersicht und wiederverwendbarer Design-Skill für Yannicks Projekte.
 
-## Dateien
+## Bestandteile
 
-- [AGENTS.md](./AGENTS.md): zentrale Arbeitsregeln und Vorlage für die grobe Codeübersicht.
+- [AGENTS.md](./AGENTS.md): gemeinsame Arbeitsregeln und Codeübersicht.
 - [CLAUDE.md](./CLAUDE.md): Claude-Code-Einstieg mit Import von AGENTS.md.
-
-Der bisherige Dateiname `Claude.md` wurde auf `CLAUDE.md` vereinheitlicht.
-
-Dieses Repository enthält nur Dokumentationsvorlagen, keinen Anwendungscode.
+- [PRODUCT.md](./PRODUCT.md): Vorlage für Produkt, Zielgruppe und Rahmenbedingungen.
+- [DESIGN.md](./DESIGN.md): Vorlage für Bildwelt, Farben, Schrift, Komponenten und Bedienung.
+- [.agents/skills/impeccable/SKILL.md](./.agents/skills/impeccable/SKILL.md):
+  Impeccable 4.6.0 für Designarbeit und Oberflächenprüfung.
+- [Herkunft und technische Grenzen](./docs/impeccable-source.md).
 
 ## In einem Projekt verwenden
 
-1. AGENTS.md und bei Nutzung von Claude Code CLAUDE.md ins Projekt übernehmen.
-   Bestehende projektspezifische Anweisungen integrieren und erhalten.
-2. Die Platzhalter in AGENTS.md anhand des tatsächlichen Codes ausfüllen.
-3. Bei jeder Entwicklungsaufgabe die betroffenen Angaben prüfen und bei relevanten
-   Änderungen im selben Commit/PR aktualisieren.
+1. AGENTS.md, bei Claude Code zusätzlich CLAUDE.md, PRODUCT.md, DESIGN.md und den
+   vollständigen Ordner `.agents/skills/impeccable/` übernehmen.
+2. Vorhandene Projektdateien integrieren, nicht blind ersetzen.
+3. Produkt- und Designvorlagen aus dem tatsächlichen Projekt ausfüllen.
+4. Bei UI-Aufgaben den Design-Skill verwenden; ansonsten nur relevante Arbeitsregeln lesen.
+5. Dokumentation bei relevanten Änderungen im selben Commit/PR aktualisieren.
 
-Die Übersicht enthält Zweck, Funktionen, Architektur, wichtige Dateien,
-Datenfluss, Speicherung, Entwicklung, Prüfungen und aktuelle Einschränkungen.
-Sie bleibt kurz und beschreibt den aktuellen Stand.
+Beispielaufträge: „Prüfe diese Ansicht mit Impeccable critique“,
+„Verbessere die mobilen Abstände mit adapt“ oder „Gib dieser Ansicht einen polish-Durchgang“.
+Diese Begriffe sind Skill-Arbeitsweisen; ihre Anzeige als Slash-Commands hängt vom Werkzeug ab.
 
-Die Aktualisierung geschieht während der Entwicklungsarbeit. Es ist kein
-zeitgesteuerter Hintergrunddienst eingerichtet. Änderungen an diesem Template
-werden nicht automatisch in bestehende Projekte übertragen.
+Der Launcher kann beim ersten Aufruf die gepinnte Engine herunterladen.
+Automatische Hooks sind nicht vorinstalliert. In eingeschränkten Umgebungen stehen die
+Markdown-Anleitungen zur Verfügung; Engine und Live-Funktionen sind separat zu prüfen.
+Es sind keine Bilder, Feen-Farbpaletten, bezahlten APIs oder Anwendungsframeworks vorgegeben.
 
-*Aktualisiert: 2026-10-13*
+Änderungen an diesem Template werden nicht automatisch in bestehende Projekte übertragen.
+Dieses Repository enthält keinen Anwendungscode.
+
+*Aktualisiert: 2026-10-25*
