@@ -53,10 +53,20 @@ prüfe bei Unklarheiten die relevanten Quelldateien.
 Die Pflege erfolgt bei der Arbeit am Repository. Diese Anweisung allein startet
 keinen zeitgesteuerten Hintergrundlauf und aktualisiert keine anderen Repositories.
 
+## Design-Skill
+
+- Für beauftragte UI-Arbeiten ist Impeccable unter `.agents/skills/impeccable/SKILL.md`
+  verfügbar. Lade nur die für den Auftrag relevanten Referenzen.
+- Einrichtung und Grenzen: [docs/impeccable.md](./docs/impeccable.md).
+- Bestehende Identität und Funktionen erhalten, sofern kein Redesign beauftragt ist.
+  Der Skill allein erweitert den Auftrag nicht und erlaubt keine kostenpflichtigen Aufrufe.
+- Für Listen-, Notiz- und Verwaltungs-Apps ruhige, vertraute iOS-Bedienmuster bevorzugen;
+  Gesten nicht pauschal auf Spiele übertragen. Reduced Motion und Tastaturbedienung beachten.
+
 ## Codeübersicht
 
 > Vorlage: Beim Einsatz in einem Projekt anhand des vorhandenen Codes ausfüllen.
-> Dieses Template-Repository enthält ausschließlich Markdown-Dateien, keinen App-Code.
+> Dieses Template-Repository enthält Markdown-Vorlagen und Impeccable samt Referenzen und Hilfsskripten, keinen App-Code.
 
 **Projekt:** [Name]  
 **Zweck:** [Was macht die Anwendung, für wen?]  
@@ -96,4 +106,4 @@ Bei PWA/Offlinebetrieb Cache- und Synchronisationsverhalten kurz erklären.]
 - [Nur aktuelle, für weitere Änderungen relevante Entscheidungen oder bekannte Probleme]
 - [Besonders zu erhaltende Funktionen / projektspezifische Anforderungen]
 
-*Template-Regeln aktualisiert: 2026-10-13*
+*Template-Regeln aktualisiert: 2026-10-26*
