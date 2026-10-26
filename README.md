@@ -9,7 +9,14 @@ Kompakte Arbeitsanweisungen und eine laufend gepflegte Codeübersicht für Yanni
 
 Der bisherige Dateiname `Claude.md` wurde auf `CLAUDE.md` vereinheitlicht.
 
-Dieses Repository enthält nur Dokumentationsvorlagen, keinen Anwendungscode.
+Dieses Repository enthält Dokumentationsvorlagen und den wiederverwendbaren Impeccable-Design-Skill samt Hilfsskripten, keinen Anwendungscode.
+
+## Design-Skill Impeccable
+
+- Vollständiger Skill unter `.agents/skills/impeccable/`.
+- Claude Code nutzt denselben Stand über `.claude/skills/impeccable`.
+- [Einrichtung, Befehle und Herkunft](./docs/impeccable.md).
+- Lizenz und Dritthinweise unter `third-party/impeccable/`.
 
 ## In einem Projekt verwenden
 
@@ -27,4 +34,4 @@ Die Aktualisierung geschieht während der Entwicklungsarbeit. Es ist kein
 zeitgesteuerter Hintergrunddienst eingerichtet. Änderungen an diesem Template
 werden nicht automatisch in bestehende Projekte übertragen.
 
-*Aktualisiert: 2026-10-13*
+*Aktualisiert: 2026-10-26*
