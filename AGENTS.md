@@ -63,6 +63,15 @@ keinen zeitgesteuerten Hintergrundlauf und aktualisiert keine anderen Repositori
 - Für Listen-, Notiz- und Verwaltungs-Apps ruhige, vertraute iOS-Bedienmuster bevorzugen;
   Gesten nicht pauschal auf Spiele übertragen. Reduced Motion und Tastaturbedienung beachten.
 
+## Spezialisierte Entwicklungs-Skills
+
+- **Bug Hunter** (`.agents/skills/bug-hunter/SKILL.md`): Bei reproduzierbaren Bugs, Regressionen oder fehlgeschlagenen Tests gezielt Ursachen finden und Absicherung vorbereiten.
+- **PWA Quality Check** (`.agents/skills/pwa-quality-check/SKILL.md`): Bei Änderungen an iPhone-/Desktop-Bedienung, Kamera/Barcode, Service Worker oder Offline-/Sync-Verhalten prüfen.
+- **Supabase Guardian** (`.agents/skills/supabase-guardian/SKILL.md`): Bei Supabase-Datenzugriffen, Auth, RLS, Storage oder Schema-/Migrationsänderungen Risiken kontrollieren.
+- Der Dev-Agent bzw. ausführende Coding-Agent lädt **nur die für den konkreten Auftrag relevanten** Skills. Kombinationen bei Überschneidungen sind erlaubt; keine pauschalen Vollprüfungen bei jeder Kleinigkeit.
+- Diese Skill-Dateien sind Arbeitsanweisungen, keine selbstlaufenden Agenten und keine automatisch aktivierten GitHub-Actions. Bestehende Projekte bekommen neue Skills nicht ohne Übernahme der Dateien.
+- Die bestehenden Regeln bleiben unverändert: **Vor jedem Merge nach `main` neue ausdrückliche Freigabe**, Deployment nur im autorisierten Umfang, keine riskanten/destruktiven Änderungen ohne Freigabe.
+
 ## Codeübersicht
 
 > Vorlage: Beim Einsatz in einem Projekt anhand des vorhandenen Codes ausfüllen.
@@ -106,4 +115,4 @@ Bei PWA/Offlinebetrieb Cache- und Synchronisationsverhalten kurz erklären.]
 - [Nur aktuelle, für weitere Änderungen relevante Entscheidungen oder bekannte Probleme]
 - [Besonders zu erhaltende Funktionen / projektspezifische Anforderungen]
 
-*Template-Regeln aktualisiert: 2026-10-26*
+*Template-Regeln aktualisiert: 2026-10-27*
