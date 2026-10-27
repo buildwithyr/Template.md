@@ -18,6 +18,16 @@ Dieses Repository enthält Dokumentationsvorlagen und den wiederverwendbaren Imp
 - [Einrichtung, Befehle und Herkunft](./docs/impeccable.md).
 - Lizenz und Dritthinweise unter `third-party/impeccable/`.
 
+## Weitere Entwicklungs-Skills
+
+Drei gezielte Ergänzungen in `.agents/skills/`, jeweils als `SKILL.md` und für Claude Code über `.claude/skills/` verlinkt:
+
+- **Bug Hunter** – reproduzierbare Fehlerdiagnose und Regressionstests.
+- **PWA Quality Check** – iPhone-/Desktop-PWA, Kamera, Barcode und Offline-/Sync-Verhalten.
+- **Supabase Guardian** – Auth, RLS, Datenintegrität, Storage und sichere Migrationen.
+
+Der Dev-Agent/Coding-Agent zieht Skills nur bei passenden Aufgaben hinzu. Es gibt dadurch **keinen automatischen Hintergrundlauf**, keine zusätzliche API und keine automatische Übernahme in bereits existierende Projekte. Branch-/PR-Workflow und explizite Merge-Freigaben gelten weiterhin.
+
 ## In einem Projekt verwenden
 
 1. AGENTS.md und bei Nutzung von Claude Code CLAUDE.md ins Projekt übernehmen.
@@ -34,4 +44,4 @@ Die Aktualisierung geschieht während der Entwicklungsarbeit. Es ist kein
 zeitgesteuerter Hintergrunddienst eingerichtet. Änderungen an diesem Template
 werden nicht automatisch in bestehende Projekte übertragen.
 
-*Aktualisiert: 2026-10-26*
+*Aktualisiert: 2026-10-27*
