@@ -105,6 +105,9 @@ Bei PWA/Offlinebetrieb Cache- und Synchronisationsverhalten kurz erklären.]
 ### Entwicklung und Prüfung
 
 - **Lokal starten:** [Tatsächlicher Befehl bzw. Vorgehen]
+- **Build:** [Tatsächlicher Befehl oder „statische Dateien, kein Build“]
+- **Produktionsbranch:** [Tatsächlicher Branch oder „kein Produktivdeployment“]
+- **Nach Projekttyp:** Bei statischen Seiten lokale URL und Linkprüfung nennen. Bei Web-Apps Installationsbefehl und Test-/Build-Skripte aus `package.json` angeben. Bei PWAs zusätzlich den Offline-Ablauf dokumentieren.
 - **Tests / Checks:** [Vorhandene Befehle bzw. manuelle Prüfung; fehlende Tests benennen]
 - **Build:** [Befehl oder „kein Build-Schritt“]
 - **Deployment:** [Dienst, veröffentlichter Branch und Vorgehen, sofern belegt]
