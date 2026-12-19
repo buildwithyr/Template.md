@@ -1,0 +1,5 @@
+# Security before release
+
+Use the `pre-launch-security` skill for new and existing projects. Establish a threat model before writing code. Use server-side authorization for every protected API and object, private storage and least-privilege database policies. Never ship service-role keys, real credentials or private data in frontend bundles or Git. Validate incoming requests and uploads, enforce HTTPS, appropriate headers, CORS and CSRF controls, limit abuse, and test access with authorized isolated accounts. Review dependencies, lockfiles, vendored code and Git history for known vulnerabilities and secrets. Keep development servers local by default. Do not introduce paid scanning services or automatic CI jobs without approval. Use an existing supported auth provider, never implement custom password hashing. Document findings and blockers, and require explicit authorization for production permissions, key rotation and merges. No production testing with real personal data.
+
+For responsible disclosure, contact the project owner privately. Do not publish secret values, personal data or detailed live exploit information in issues.
